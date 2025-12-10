@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <title>About Me — Nursyafiqah</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      background-color: #f3fff6;
+      color: #0b3d0b;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    .nav {
+      background-color: #dff7df;
+      text-align: center;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid #b6d8b6;
+    }
+    .nav a {
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #0b3d0b;
+      font-size: 1em;
+    }
+    .nav a:hover { color: #4CAF50; }
+
+    h1 {
+      background-color:#A2D9A0;
+      color:white;
+      font-family:baskerville;
+      font-size:3em;
+      text-align:center;
+      padding:10px 0;
+      margin:0;
+    }
+
+    .section-card {
+      max-width: 900px;
+      background-color: #fff;
+      margin: 30px auto;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #d6efe0;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    .section-card h2 {
+      color: #0b5f0b;
+      margin-top: 0;
+      text-align: center;
+      border-bottom: 1px solid #d6efe0;
+      padding-bottom: 10px;
+    }
+    .section-card p, 
+    .section-card ul {
+      max-width: 850px;
+      margin: 15px auto;
+    }
+    .section-card ul {
+      padding-left: 20px;
+    }
+
+    .hobby-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 15px;
+    }
+    .hobby-item {
+      text-align: center;
+      width: 150px;
+    }
+    .hobby-item img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    .hobby-item img:hover { transform: scale(1.05); }
+    .hobby-item p { margin: 5px 0 0 0; font-size: 0.9em; }
+
+    #imgModal {
+      display:none;
+      position:fixed;
+      left:0;
+      top:0;
+      width:100%;
+      height:100%;
+      background:rgba(0,0,0,0.85);
+      z-index:9999;
+      justify-content:center;
+      align-items:center;
+    }
+    #modalImg {
+      max-width:90%;
+      max-height:90%;
+      border:4px solid white;
+      border-radius:10px;
+    }
+
+    .video-center { text-align:center; margin-top:20px; }
+    .video-center video { border-radius:8px; }
+    .video-center p { margin-top:10px; font-weight:bold; }
+
+    .social-media {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 15px;
+    }
+    .social-media img {
+      width: 40px;
+      height: 40px;
+    }
+
+    .back-to-top {
+      text-align:center;
+      margin:20px 0;
+    }
+    .back-to-top a {
+      display:inline-block;
+      padding:10px 20px;
+      background-color:#0b5f0b;
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      border-radius:5px;
+      transition:0.3s;
+    }
+    .back-to-top a:hover { background-color:#0d7a0d; }
+
+    .footer {
+      width:100%;
+      padding:10px;
+      background:#e6f9ea;
+      font-size:0.8em;
+      text-align:center;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+<a name="top"></a>
+
+<div class="nav">
+  <a href="index.html">Home</a> |
+  <a href="about.html">About</a> |
+  <a href="education.html">Education</a> |
+  <a href="skills.html">Skills</a> |
+  <a href="experience.html">Experience</a> |
+  <a href="contact.html">Contact</a>
+</div>
+
+<h1>ABOUT ME</h1>
+
+<div class="section-card">
+  <h2>About Me</h2>
+  <p>
+    I am a dedicated and detail-oriented undergraduate student pursuing a 
+    <strong>Bachelor of Information Science (Hons) in Library Management</strong>. 
+    I have a strong passion for organizing, managing, and curating information, 
+    with a keen interest in digital libraries, information retrieval systems, 
+    and data management.
+  </p>
+  <p>
+    Through my studies, I have developed solid skills in using library management 
+    software, Microsoft Office, and data visualization tools, which enable me 
+    to analyze, organize, and present information efficiently.
+  </p>
+</div>
+
+<div class="section-card">
+  <h2>Hobby & Interest</h2>
+  <ul>
+    <li>Love to read books, especially thrillers, enjoying suspenseful plots and unexpected twists.</li>
+    <li>Passionate about drawing and coloring, experimenting with different styles and techniques.</li>
+    <li>Enjoy cooking and exploring new recipes from various cuisines.</li>
+  </ul>
+
+  <div class="hobby-gallery">
+    <div class="hobby-item">
+      <img src="ular.jpg" alt="Artwork 1" onclick="openModal(this.src)">
+      <p>Artwork 1</p>
+    </div>
+    <div class="hobby-item">
+      <img src="kasut.jpg" alt="Artwork 2" onclick="openModal(this.src)">
+      <p>Artwork 2</p>
+    </div>
+    <div class="hobby-item">
+      <img src="harimau.jpg" alt="Artwork 3" onclick="openModal(this.src)">
+      <p>Artwork 3</p>
+    </div>
+  </div>
+
+  <div class="video-center">
+    <video width="400" controls>
+      <source src="paint.mp4" type="video/mp4">
+      <source src="paint.webm" type="video/webm">
+      Your browser does not support HTML video.
+    </video>
+    <p>Relief Painting</p>
+  </div>
+</div>
+
+<div class="section-card">
+  <h2>Soft Skills</h2>
+  <ul>
+    <li>Creativity – Generating innovative ideas and approaches.</li>
+    <li>Time Management – Prioritizing tasks efficiently to meet deadlines.</li>
+    <li>Communication Skills – Clear and effective verbal and written communication.</li>
+    <li>Adaptability / Flexibility – Adjusting well to changing environments or tasks.</li>
+    <li>Teamwork – Collaborating effectively with others.</li>
+    <li>Problem Solving – Analyzing issues and finding practical solutions.</li>
+  </ul>
+</div>
+
+<div class="section-card">
+  <h2>Social Media</h2>
+  <div class="social-media">
+    <a href="https://www.instagram.com/syafiqahhrdzi" target="_blank">
+      <img src="instagram.jpg" alt="Instagram">
+    </a>
+    <a href="https://www.facebook.com/syafiqah.radzi.54" target="_blank">
+      <img src="facebook.jpg" alt="Facebook">
+    </a>
+    <a href="https://www.tiktok.com/@syafiqahhradzi" target="_blank">
+      <img src="tiktok.jpg" alt="TikTok">
+    </a>
+  </div>
+</div>
+
+<div class="section-card">
+  <h2>Motto / Quote</h2>
+  <p style="text-align:center; font-style:italic;">
+    "Knowledge is power, but applied knowledge creates impact."
+  </p>
+</div>
+
+<div class="back-to-top">
+  <a href="#top">Back to Top</a>
+</div>
+
+<div id="imgModal" onclick="closeModal()">
+  <img id="modalImg">
+</div>
+
+<script>
+function openModal(src) {
+  const modal = document.getElementById("imgModal");
+  const img = document.getElementById("modalImg");
+  img.src = src;
+  modal.style.display = "flex";
+}
+function closeModal() {
+  document.getElementById("imgModal").style.display = "none";
+}
+</script>
+
+<div class="footer">
+  © <b>Nursyafiqah</b> — <small>© <b>Nursyafiqah</b> — 2025 - All Right Reserved</small>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
